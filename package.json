@@ -1,0 +1,14 @@
+{
+  "name": "orion-radio",
+  "version": "0.2.2",
+  "author": "Roy Brenes Navarro",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test.mjs"
+  }
+}
